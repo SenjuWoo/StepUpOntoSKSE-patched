@@ -16,6 +16,6 @@ Without SkyParkour installed this build behaves identically to the original.
 
 ## Credits
 
-- **The original StepUpOnto SKSE author** — all step-up design and implementation. This is their work with a two-function compatibility guard added, released under the mod's open modification permissions with credit.
+- **TheShinyHaxorus** — original StepUpOnto SKSE: all step-up design and implementation. This is their work with a two-function compatibility guard added, released under the mod page's open modification permissions with credit.
 - SkyParkour V3 by Waffuru (the graph variable this build checks).
 - Compatibility patch by SenjuWoo (NPC Pathing NG).
